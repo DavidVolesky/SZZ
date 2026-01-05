@@ -5,6 +5,6 @@ nav_order: 4
 has_children: true
 ---
 
-# Přílohy a omáčky
+# Bezpečnost počítačových systémů
 
 Předmět zahrnuje vybraná témata z předmětů: Ochrana a bezpečnost dat, Bezpečnost a spolehlivost softwaru, Bezpečnost a ochrana osobních dat v mobilních ICT
