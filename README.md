@@ -1,9 +1,9 @@
 ---
 layout: default
-title: Státní závěrečné zkoušky
+title: SZZ
 nav_order: 1
 has_children: true
 ---
 
-# Státní závěrečné zkoušky
+# SZZ
 Repozitář pro zpracované otázky na státní závěrečné zkoušky.
