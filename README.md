@@ -5,5 +5,5 @@ nav_order: 1
 has_children: true
 ---
 
-# SZZ
+# Státní závěrečné zkoušky
 Repozitář pro zpracované otázky na státní závěrečné zkoušky.
